@@ -1,0 +1,1 @@
+# Power-angle-curve-of-synchronous-generator
